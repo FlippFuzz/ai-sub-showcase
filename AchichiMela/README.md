@@ -2,6 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
+| 2026&#8209;11&#8209;30 | <a href="https://youtu.be/N6QPIKudFmM"><img src="https://i.ytimg.com/vi/N6QPIKudFmM/mqdefault.jpg" width="100" /></a> | [楽曲オタクのボカロ＆アニソン歌枠なのじゃ！【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=N6QPIKudFmM) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/N6QPIKudFmM) |
 | 2026&#8209;11&#8209;30 | <a href="https://youtu.be/ikySBdfCJI0"><img src="https://i.ytimg.com/vi/ikySBdfCJI0/mqdefault.jpg" width="100" /></a> | [真エンディングへ！ENGLISH PEAK STREAMのじゃ！【ホロライブ/アソビ★まわり隊！/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=ikySBdfCJI0) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/ikySBdfCJI0) |
 | 2026&#8209;11&#8209;29 | <a href="https://youtu.be/7C-pjZpPWfM"><img src="https://i.ytimg.com/vi/7C-pjZpPWfM/mqdefault.jpg" width="100" /></a> | [【アソビ大全】「運」の熱千めら VS「ありえんスマート」の鈴鳴つづり【ホロライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=7C-pjZpPWfM) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/7C-pjZpPWfM) |
 | 2026&#8209;11&#8209;28 | <a href="https://youtu.be/nsEBVWpQOWU"><img src="https://i.ytimg.com/vi/nsEBVWpQOWU/mqdefault.jpg" width="100" /></a> | [ルールを破ると即終了「絶対遵守」クリア耐久で半泣きのじゃ…【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=nsEBVWpQOWU) | [g35l&#8209;g38f&#8209;g35l<br>011910](./v/nsEBVWpQOWU) |
