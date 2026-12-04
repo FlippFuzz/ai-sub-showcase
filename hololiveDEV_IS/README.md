@@ -2,7 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
-| 2026&#8209;11&#8209;29 | <a href="https://youtu.be/OEVnjgkzn-0"><img src="https://i.ytimg.com/vi/OEVnjgkzn-0/mqdefault.jpg" width="100" /></a> | [【チラ見せ】ReGLOSS AR LIVE "X-ReCHORD" #ReGLOSS_ARLIVE](https://flippfuzz.github.io/ai-sub-player/?uploader=hololiveDEV_IS&v=OEVnjgkzn-0) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/OEVnjgkzn-0) |
+| 2026&#8209;11&#8209;29 | <a href="https://youtu.be/OEVnjgkzn-0"><img src="https://i.ytimg.com/vi/OEVnjgkzn-0/mqdefault.jpg" width="100" /></a> | [【チラ見せ】ReGLOSS AR LIVE "X-ReCHORD" #ReGLOSS_ARLIVE](https://flippfuzz.github.io/ai-sub-player/?uploader=hololiveDEV_IS&v=OEVnjgkzn-0) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/OEVnjgkzn-0) |
 | 2026&#8209;01&#8209;08 | <a href="https://youtu.be/wlPLYUOmtHE"><img src="https://i.ytimg.com/vi/wlPLYUOmtHE/mqdefault.jpg" width="100" /></a> | [【チラ見せ】ReGLOSS 1st Live "Flashpoint"【有明アリーナ】](https://flippfuzz.github.io/ai-sub-player/?uploader=hololiveDEV_IS&v=wlPLYUOmtHE) | [g36f&#8209;g35l<br>001809](./v/wlPLYUOmtHE) |
 | 2025&#8209;11&#8209;14 | <a href="https://youtu.be/lXten0BT3ZE"><img src="https://i.ytimg.com/vi/lXten0BT3ZE/mqdefault.jpg" width="100" /></a> | [【#ReGLOSS2周年】ReGLOSS 2nd Anniversary](https://flippfuzz.github.io/ai-sub-player/?uploader=hololiveDEV_IS&v=lXten0BT3ZE) | [g36f&#8209;g35l<br>001809](./v/lXten0BT3ZE) |
 | 2025&#8209;11&#8209;13 | <a href="https://youtu.be/DiHB5voNt00"><img src="https://i.ytimg.com/vi/DiHB5voNt00/mqdefault.jpg" width="100" /></a> | [真夏のReGLOSSカラオケ！〜新曲披露もあるよ〜【#真夏のReGLOSS】](https://flippfuzz.github.io/ai-sub-player/?uploader=hololiveDEV_IS&v=DiHB5voNt00) | [g36f&#8209;g35l<br>001809](./v/DiHB5voNt00) |
