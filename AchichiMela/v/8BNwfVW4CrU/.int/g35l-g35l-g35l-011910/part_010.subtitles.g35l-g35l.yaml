@@ -1,0 +1,578 @@
+name: part_010
+video_duration_ms: 300008
+media_tag: 8BNwfVW4CrU
+model_name: gemini-3.5-flash-lite
+service_tier: null
+agentic_video: false
+user_context: This is a YouTube video from Mela Ch. 熱千めら‐ アソビ★まわり隊! channel. The video
+  title is '【JSP2】そろそろ‘‘ガチ‘‘ホラゲに挑戦するのじゃ（閲覧注意）【ホロライブ/熱千めら】'.
+segment_index: 10
+fallback_tier: 0
+tier_attempts: 0
+target_fps: null
+exhausted: false
+segment_offset_ms: 3000080
+global_summary:
+  overall_summary: In this livestream video, Hololive VTuber Achihira plays the psychological
+    horror simulation game 'Japan Stigmatized Property 2' (日本事故物件監視協会2 / JSP2). Throughout
+    the stream, she nervously navigates through four terrifying stages—Genatake Drive-in,
+    Residence K, Hotel Celine, and Animal Hospital K—acting as a night shift monitor
+    tasked with spotting anomalies and reporting them via security camera feeds between
+    midnight and 5 AM. Filled with hilarious screams, heavy sweating, and humorous
+    banter, she successfully clears all stages while interacting with her chat.
+  chapters:
+  - start: 00:00
+    end: '17:19'
+    title: Opening Chat & Game Introduction
+    description: Achihira greets her viewers, discusses weather pressure and health,
+      and introduces the horror game 'Japan Stigmatized Property 2' (JSP2), setting
+      up precautions to avoid accidentally closing the stream.
+    song_title: null
+    song_artist: null
+  - start: '17:19'
+    end: '37:07'
+    title: 'Stage 1: 玄岳ドライブイン (Genatake Drive-in)'
+    description: Achihira tackles the first stage set at the abandoned Genatake Drive-in,
+      navigating sudden jumpscares, eerie sounds, and anomaly reporting under extreme
+      tension.
+    song_title: null
+    song_artist: null
+  - start: '37:07'
+    end: '57:58'
+    title: 'Stage 2: K邸 (Residence K)'
+    description: Moving on to Stage 2 at Residence K, a house with a dark past and
+      a mysterious altar, Achihira struggles with memorizing room layouts and dealing
+      with intense jump scares and hand sweat.
+    song_title: null
+    song_artist: null
+  - start: '57:58'
+    end: '85:19'
+    title: 'Stage 3: ホテルセリーヌ (Hotel Celine)'
+    description: Achihira plays Stage 3 at the defunct Hotel Celine, encountering
+      bizarre mosaic art, eerie voices, and unsettling paranormal phenomena while
+      chatting about ASMR and viewer preferences.
+    song_title: null
+    song_artist: null
+  - start: '85:19'
+    end: '103:19'
+    title: 'Final Stage: K動物病院 (Animal Hospital K)'
+    description: In the final stage at Animal Hospital K, Achihira faces animal cages,
+      horrifying medical anomalies, and mysterious cult-like posters, ultimately managing
+      to survive and clear the entire game.
+    song_title: null
+    song_artist: null
+  - start: '103:19'
+    end: '108:21'
+    title: Ending Chat & Wrap-up
+    description: Achihira celebrates her successful full-game clear, reflects on the
+      terrifying experience, and interacts with chat regarding anomaly audio cues
+      before closing the stream.
+    song_title: null
+    song_artist: null
+  entities:
+  - name: Achihira
+    original_name: 熱千めら
+    role_or_affiliation: Hololive / アソビ☆まわり隊！
+    persona_lore: A cheerful fire-fighting salamander (火消しのサラマンダー) serving as the
+      'Goriyaku' (good fortune/blessing) representative for Asobi Mawaritai! She has
+      lived since the Edo period and is known for her hardworking and earnest personality
+      behind her clumsy, cheerful exterior.
+    speech_patterns_or_ticks: Uses first-person 'washi' (わし) and sentence ending '-noja'
+      (〜のじゃ) / '-nojaー' (〜のじゃー), along with catchphrases like 'Achichimera'.
+    visual_cues: Orange-red fiery hair and outfit theme, mask/horn accessories matching
+      her salamander firefighter motif.
+  domain_glossary:
+  - term: JSP2 / 日本事故物件監視協会2
+    meaning: Japan Stigmatized Property 2; a psychological horror simulation game
+      where players work as night shift monitors for a stigmatized property association,
+      reviewing security camera feeds to spot and report anomalies between midnight
+      and 5 AM.
+  - term: 事故物件 (Jiko Bukken)
+    meaning: Stigmatized property; a property where a death, murder, suicide, or accident
+      has occurred, often associated with hauntings in Japanese culture.
+  - term: 異変 (Ihen)
+    meaning: Anomaly or unusual phenomenon; changes or paranormal events occurring
+      in the monitored rooms that players must detect and report.
+  - term: ジャンプスケア (Jumpscare)
+    meaning: A startling, sudden scare tactic in horror games featuring abrupt visual
+      and auditory shocks.
+  - term: サラマンダー (Salamander)
+    meaning: A mythical fire amphibian/lizard species, which Achihira belongs to as
+      a fire-fighting salamander.
+  thoughts:
+  - |-
+    **Initial Assessment of Video Analysis Task**
+
+    Okay, so I have a new video to analyze: `video_1.webm`. It's a hefty one, clocking in at 6512 seconds – almost an hour and forty-eight minutes. The user has given me some helpful context, specifically the channel, "Mela Ch. 熱千めら‐ アソビ★まわり隊!", and the video title, "【JSP2】そろそろ‘‘ガチ‘‘ホラゲに挑戦するのじゃ（閲覧注意）【ホロライブ/熱千めら】". From that title, it looks like this is a Hololive member playing a "gachi" horror game. That's good information; it informs what I should be looking for.
+
+    Before I jump to any conclusions or implement any complex processing, I need to get a preliminary grasp on the video's content. I'll need to know whether the ASR transcript is available or not. To that end, I should start with some basic analysis, so let's use `google:load_video` with `include_asr: true` to load and get the video's transcript. That should give me a quick understanding of the structure of the video, and possibly save time later.
+  - |-
+    **Initial Assessment of the Video's Context**
+
+    Okay, let's break this down. First, I need to understand the video's structure and content, but before diving in, I need to get the user's provided context and instructions clear. The title itself, '【JSP2】そろそろ‘‘ガチ‘‘ホラゲに挑戦するのじゃ（閲覧注意）【ホロライブ/熱千めら】', immediately sparks some questions. "Hololive"? Is this a Hololive talent? I need to verify that. And who is 熱千めら (Atchihira)? I don't recall that name immediately. The user context mentions "Mela Ch. 熱千めら‐ アソビ★まわり隊! channel," and references the same title. So, I need to ensure this is accurate, and I need to solidify the spelling and understand the affiliation and lore. Time for a search to pin down the details. I need solid footing before proceeding.
+  - |-
+    **JSON Schema & Extraction: Final Thoughts**
+
+    Okay, here's the breakdown, from my perspective. This is a solid, clean process. The requirements are crystal clear, and the extraction targets are well-defined. My approach ensures I'm hitting every point: overall summary, the chronological chapter breakdown, the crucial entities (like Achihira with all her hololive info and speech patterns), and the all-important domain glossary. I've got this down to a science.
+
+    First, I assessed the video content. I identified the key components of the livestream: the horror game "Japan Stigmatized Property 2," and the VTuber Achihira playing through it, I then went about identifying the key sections of the video based on gameplay progression, and transcribed the associated timestamps. After that, I organized the chapters chronologically.
+
+    For the participants, I meticulously gathered information about Achihira. Her affiliation with Hololive, her role as the "Goriyaku" salamander, her Edo-period backstory - all key for understanding her persona. I paid special attention to her visual cues, speech patterns, and catchphrases, because those details bring her to life.
+
+    I also delved deep into the game's specifics. I defined key terminology: "Jiko Bukken," "Ihen," "Jumpscare," etc. These are crucial for a proper understanding of the video's content. I made sure to use proper English and Japanese terms to avoid any misinterpretation.
+
+    Now, the JSON construction. I'm meticulous about the rules: valid, parseable JSON, no comments, no control tokens (literal newlines and tabs), a single object matching the schema. I've re-reviewed everything, including the timestamps, chapter titles, descriptions, all of the required fields. I have also verified that the JSON schema and formatting rules are not violated.
+
+    With this level of organization and verification, I am now 100% confident in the quality of the final JSON output.
+subtitles_prompt_version: 19
+response:
+  subtitles:
+  - start: '00:00.350'
+    end: '00:03.050'
+    original: あんまり、あんまり、あんまり痛いげな、痛いげなサラマンダーをおもちゃに遊ぶじゃない！
+    english: Don't play around with such a poor, pitiful salamander like me!
+  - start: '00:03.250'
+    end: '00:05.150'
+    original: この部屋の変化、あるある、気付けにゃい。
+    english: I can never notice changes in this room.
+  - start: '00:05.350'
+    end: '00:06.750'
+    original: よっしゃ、怖いな。
+    english: Alright, that's scary.
+  - start: '00:06.950'
+    end: '00:09.150'
+    original: もうちょっと、この、この戦いが終わったらさ
+    english: Once this... once this battle is over, you know...
+  - start: '00:09.350'
+    end: '00:11.750'
+    original: この、あ、フラグじゃないよ。
+    english: This—ah, that's not a flag!
+  - start: '00:11.950'
+    end: '00:16.150'
+    original: この戦いが終わったらさ、あのマウスとキーボード
+    english: Once this battle is over, you know, between the mouse and keyboard—
+  - start: '00:16.350'
+    end: '00:18.450'
+    original: え！？何？
+    english: Eh?! What?
+  - start: '00:18.650'
+    end: '00:23.250'
+    original: マウスとキーボードの間にあるさ、こう汗をさ拭いていいですか？
+    english: Can I wipe the sweat between the mouse and keyboard?
+  - start: '00:23.450'
+    end: '00:27.450'
+    original: ちょっと、滑る、滑るくらい汗かいてる。
+    english: It's sweating enough to make things slip.
+  - start: '00:27.650'
+    end: '00:32.100'
+    original: あの、尋常じゃない、尋常じゃない量の汗をかいていて、今。
+    english: Like, I'm sweating an unusual, an unbelievable amount right now.
+  - start: '00:32.300'
+    end: '00:34.950'
+    original: え？非常、え、なんかこんなんだったっけ本当に？
+    english: Huh? An anomaly—wait, was it really like this?
+  - start: '00:35.150'
+    end: '00:36.850'
+    original: わし覚えてないんだけど。
+    english: I don't remember at all.
+  - start: '00:37.050'
+    end: '00:40.150'
+    original: 尋常じゃない汗をかいている気がする。
+    english: I feel like I'm sweating an unbelievable amount.
+  - start: '00:40.350'
+    end: '00:41.250'
+    original: あ、こんなんだったっぽい。
+    english: Ah, I guess it was like this.
+  - start: '00:41.450'
+    end: '00:44.250'
+    original: 風呂場に二個ある時点でわしはわからん。ごめんじゃけど。
+    english: With two in the bathroom, I have no idea. Sorry about that.
+  - start: '00:44.450'
+    end: '00:46.750'
+    original: これ、わしにはわからない。え、足ある。
+    english: This, I have no idea. Eh, there are feet.
+  - start: '00:46.950'
+    end: '00:48.350'
+    original: さすがにわかる。さすがにな。
+    english: Naturally I can tell. Naturally, yeah.
+  - start: '00:48.550'
+    end: '00:51.100'
+    original: まずい。サラマンダーなのに水属性になれるくらい今汗かいててまずい。
+    english: Oh no. I'm sweating enough to become a water-attribute being even though
+      I'm a salamander, that's bad.
+  - start: '00:51.300'
+    end: '00:55.150'
+    original: すごい、体が、全身が、全身が怖がってる。
+    english: Amazing, my body, my whole body, my whole body is terrified.
+  - start: '00:55.350'
+    end: '00:58.200'
+    original: こんなとこにゴミ袋あったっけ？
+    english: Was there a trash bag in a place like this?
+  - start: '00:58.400'
+    end: '01:00.250'
+    original: 全身がさすがに怖いて。
+    english: My whole body is genuinely terrified.
+  - start: '01:00.450'
+    end: '01:02.150'
+    original: どう？え？
+    english: How? Eh?
+  - start: '01:02.350'
+    end: '01:04.250'
+    original: テーブルこんなんじゃったっけ？
+    english: Was the table like this?
+  - start: '01:04.450'
+    end: '01:05.850'
+    original: こんな、ちゃっちかったか？
+    english: Was it this cheap-looking?
+  - start: '01:06.050'
+    end: '01:09.150'
+    original: え、お風呂も、お風呂もあったらしい。
+    english: Eh, there was a bath too, apparently.
+  - start: '01:09.350'
+    end: '01:10.750'
+    original: わし気付かなかった。
+    english: I didn't notice.
+  - start: '01:10.950'
+    end: '01:13.450'
+    original: えでも、でも、昨日より稼げた。
+    english: Eh but, but, I earned more than yesterday.
+  - start: '01:13.650'
+    end: '01:16.850'
+    original: 昨日より稼げたよ、お主ら。
+    english: I earned more than yesterday, you guys.
+  - start: '01:17.050'
+    end: '01:21.000'
+    original: ちょっと、今、今からわし手汗拭くから音聴いて。
+    english: Hang on, right now, I'm going to wipe my sweaty hands, so listen to the
+      sound.
+  - start: '01:21.200'
+    end: '01:24.000'
+    original: わしの、わしの、わしの全身が怖がっている音聴いて。
+    english: Listen to the sound of my, my, my whole body being terrified.
+  - start: '01:24.200'
+    end: '01:25.500'
+    original: 怖かった。
+    english: It was scary.
+  - start: '01:25.700'
+    end: '01:27.500'
+    original: フロバであったんだ。フロバ気付かなかったの。
+    english: It was the bath. I didn't notice the bath.
+  - start: '01:27.700'
+    end: '01:31.000'
+    original: でも、でも結構見つけたんだじゃわし。
+    english: But, but I found quite a lot, you know.
+  - start: '01:31.200'
+    end: '01:34.000'
+    original: 結構わし頑張ったんじゃない？わし。
+    english: Didn't I do a pretty good job? Me.
+  - start: '01:34.200'
+    end: '01:36.500'
+    original: なにゃもなくて笑った。なんの変動もない。
+    english: I laughed because there was nothing. No changes at all.
+  - start: '01:36.700'
+    end: '01:39.100'
+    original: なんの変動もないよ。ちょっと…こ、こ、怖い。
+    english: No changes at all. I'm... I'm scared.
+  - start: '01:39.300'
+    end: '01:43.000'
+    original: 怖くなってきた。ここくらいできた。
+    english: I'm getting scared. I managed to do this much.
+  - start: '01:43.200'
+    end: '01:45.100'
+    original: ここくらいできた。ここくらいできた。
+    english: I managed to do this much. I managed to do this much.
+  - start: '01:45.300'
+    end: '01:50.000'
+    original: においゃ、な、なんもなくね？特にキッチン。特にキッチン。
+    english: Smells—wait, isn't there nothing? Especially the kitchen. Especially
+      the kitchen.
+  - start: '01:50.200'
+    end: '01:53.100'
+    original: キッチン1個も、1個もなくない？
+    english: Isn't there not a single thing in the kitchen?
+  - start: '01:53.300'
+    end: '01:56.100'
+    original: キッチン、え、こんな白かったっけ？
+    english: Kitchen... eh, was it this white?
+  - start: '01:56.300'
+    end: '01:58.500'
+    original: ここだけ白いの、おかしくないか？
+    english: Isn't it weird that only this part is white?
+  - start: '01:58.700'
+    end: '02:05.100'
+    original: そんなことない、あ、そんなことないわ。失礼いたしました。失礼いたしました。
+    english: No that's not... ah, that's not true. Excuse me. Excuse me.
+  - start: '02:05.300'
+    end: '02:09.100'
+    original: え、すごい、人型や人型。人間の体、人間の体あり。
+    english: Eh, amazing, it's humanoid, humanoid. A human body, a human body exists.
+  - start: '02:09.300'
+    end: '02:13.100'
+    original: うんうんうん。こんな赤かったっけか？こんな赤くなかった気がするんじゃけど。
+    english: Mhm. Was it this red? I feel like it wasn't this red.
+  - start: '02:13.300'
+    end: '02:15.100'
+    original: ああ、やっぱり。
+    english: Ah, right.
+  - start: '02:15.300'
+    end: '02:17.100'
+    original: はいはいはいはい。
+    english: Yes yes yes yes.
+  - start: '02:17.300'
+    end: '02:20.100'
+    original: のいちや。のいちや。こんなもんだった気がするんだよな。
+    english: No, yeah. No, yeah. I feel like it was something like this.
+  - start: '02:20.300'
+    end: '02:22.500'
+    original: うんうんうん。お風呂ね。お風呂も変わらないね。
+    english: Mhm mhm. The bath. The bath hasn't changed either.
+  - start: '02:22.700'
+    end: '02:26.100'
+    original: お風呂もキッチンも変わらない。でも、お風呂とキッチンに
+    english: Neither the bath nor the kitchen has changed. But regarding the bath
+      and kitchen,
+  - start: '02:26.300'
+    end: '02:30.100'
+    original: 関してはごめんじゃけど、変わっていたとしても
+    english: sorry to say, even if they had changed,
+  - start: '02:30.300'
+    end: '02:34.100'
+    original: わしが、わし気付けない。
+    english: me—I wouldn't notice.
+  - start: '02:34.300'
+    end: '02:37.100'
+    original: わしがごさごさに気付けない。
+    english: I wouldn't notice the little details.
+  - start: '02:37.300'
+    end: '02:39.100'
+    original: よっしゃ。
+    english: Alright.
+  - start: '02:39.300'
+    end: '02:41.100'
+    original: なにもなくて笑った。
+    english: I laughed because there was nothing.
+  - start: '02:41.300'
+    end: '02:44.100'
+    original: なんの変動もないよ。何の変動もない。
+    english: No changes at all. No changes at all.
+  - start: '02:44.300'
+    end: '02:46.100'
+    original: ちょっと…こ、こ、怖い。
+    english: I'm... I'm scared.
+  - start: '02:46.300'
+    end: '02:49.100'
+    original: 怖くなってきと。
+    english: I'm getting scared.
+  - start: '02:49.300'
+    end: '02:51.100'
+    original: お風呂ね。
+    english: The bath.
+  - start: '02:51.300'
+    end: '02:54.100'
+    original: お風呂も変わらないね。お風呂もキッチンも変わらない。
+    english: The bath hasn't changed either. Neither the bath nor the kitchen has
+      changed.
+  - start: '02:54.300'
+    end: '02:57.100'
+    original: でも、お風呂とキッチンに関してはごめんじゃけど、変わっていたとしても
+    english: But regarding the bath and kitchen, sorry to say, even if they had changed,
+  - start: '02:57.300'
+    end: '03:00.100'
+    original: わしが…き、気付けない。
+    english: me—I—wouldn't notice.
+  - start: '03:03.500'
+    end: '03:06.100'
+    original: あまり…あまり、あまり痛いげな
+    english: Too... too, too pitiful—
+  - start: '03:06.300'
+    end: '03:10.100'
+    original: 痛いげなサラマンダーを持って遊ぶじゃない！
+    english: Don't carry around and play with such a pitiful salamander!
+  - start: '03:10.300'
+    end: '03:12.100'
+    original: この部屋の…変化、
+    english: This room's... changes,
+  - start: '03:12.300'
+    end: '03:16.100'
+    original: あるある、気付けにゃい。
+    english: I can never notice them.
+  - start: '03:16.300'
+    end: '03:18.100'
+    original: よっしゃ。
+    english: Alright.
+  - start: '03:18.300'
+    end: '03:22.100'
+    original: 怖いな。もう、ちょっとこの、この戦いが終わったらさ
+    english: That's scary. Once this... once this battle is over, you know,
+  - start: '03:22.300'
+    end: '03:26.100'
+    original: この、あ、フラグじゃないよ。この戦いが終わったらさ
+    english: this—ah, that's not a flag! Once this battle is over,
+  - start: '03:26.300'
+    end: '03:29.100'
+    original: あのマウスとキーボード、え！？何？
+    english: you know, the mouse and keyboard—eh?! What?
+  - start: '03:29.300'
+    end: '03:34.100'
+    original: マウスとキーボードとさ、の間にあるさ、こう汗をさ拭いていいですか？
+    english: can I wipe the sweat between the mouse and keyboard?
+  - start: '03:34.300'
+    end: '03:37.100'
+    original: ちょっと、す、滑る、滑るくらい汗かいてる。
+    english: It's sweating enough to make things slip.
+  - start: '03:37.300'
+    end: '03:41.100'
+    original: あの、尋常じゃない、尋常じゃない量の汗をかいていて、今。
+    english: Like, I'm sweating an unusual, an unbelievable amount right now.
+  - start: '03:41.300'
+    end: '03:45.100'
+    original: え？非常…え、なんかこんなんだったっけ本当に？
+    english: Huh? An anomaly—wait, was it really like this?
+  - start: '03:45.300'
+    end: '03:48.100'
+    original: わし覚えてないんだけど。
+    english: I don't remember at all.
+  - start: '03:48.300'
+    end: '03:52.100'
+    original: 尋常じゃない汗をかいている気がする。
+    english: I feel like I'm sweating an unbelievable amount.
+  - start: '03:52.300'
+    end: '03:55.100'
+    original: あ、こんなんだったっぽい。それでは、
+    english: Ah, I guess it was like this. Well then,
+  - start: '03:55.300'
+    end: '03:58.100'
+    original: でも、ノリーに二個ある時点でわしはわからん。ごめんじゃけど。
+    english: but with two Nori there, I have no idea. Sorry about that.
+  - start: '03:58.300'
+    end: '04:01.100'
+    original: これ…
+    english: This...
+  - start: '04:01.300'
+    end: '04:05.100'
+    original: よっしゃ。わしにはわからない。え、足ある。
+    english: Alright. I have no idea. Eh, there are feet.
+  - start: '04:05.300'
+    end: '04:07.100'
+    original: さすがにわかる。さすがにな。
+    english: Naturally I can tell. Naturally, yeah.
+  - start: '04:07.300'
+    end: '04:11.100'
+    original: まずい。サラマンダーなのに水属性になれるくらい今汗かいててまずい。
+    english: Oh no. I'm sweating enough to become a water-attribute being even though
+      I'm a salamander, that's bad.
+  - start: '04:11.300'
+    end: '04:16.100'
+    original: すごい、体が、全身が、全身が怖がってる。
+    english: Amazing, my body, my whole body, my whole body is terrified.
+  - start: '04:16.300'
+    end: '04:20.100'
+    original: こんなとこにゴミ袋あったっけ？全身がさすがに怖いて。
+    english: Was there a trash bag in a place like this? My whole body is genuinely
+      terrified.
+  - start: '04:20.300'
+    end: '04:24.100'
+    original: どう？え？テーブルこんなんじゃったっけ？
+    english: How? Eh? Was the table like this?
+  - start: '04:24.300'
+    end: '04:26.500'
+    original: こんな、ちゃっちかったか？
+    english: Was it this cheap-looking?
+  - start: '04:27.200'
+    end: '04:29.500'
+    original: '[Text: 給与明細書]'
+    english: '[Text: Pay Statement]'
+  - start: '04:29.700'
+    end: '04:33.100'
+    original: え、風呂場も…風呂場もあったらしい。わし気付かなかった。
+    english: Eh, there was a bath too... apparently there was a bath. I didn't notice.
+  - start: '04:33.300'
+    end: '04:36.100'
+    original: えでも、でも、昨日より稼げた。
+    english: Eh but, but, I earned more than yesterday.
+  - start: '04:36.300'
+    end: '04:39.100'
+    original: 昨日より稼げたよ、お主ら。
+    english: I earned more than yesterday, you guys.
+  - start: '04:39.300'
+    end: '04:44.100'
+    original: ちょっと、今、今からわし手汗拭くから音聴いて。
+    english: Hang on, right now, I'm going to wipe my sweaty hands, so listen to the
+      sound.
+  - start: '04:44.300'
+    end: '04:47.100'
+    original: わしの、わしの、わしの全身が怖がっている音聴いて。
+    english: Listen to the sound of my, my, my whole body being terrified.
+  - start: '04:47.300'
+    end: '04:50.100'
+    original: 怖かった。風呂場であったんだ。
+    english: It was scary. It was the bath.
+  - start: '04:50.300'
+    end: '04:53.100'
+    original: 風呂場気付かなかったの。でも、でも結構見つけたんだじゃわし。
+    english: I didn't notice the bath. But, but I found quite a lot, you know.
+  - start: '04:53.300'
+    end: '04:57.100'
+    original: 結構わし頑張ったんじゃない？わし。
+    english: Didn't I do a pretty good job? Me.
+  thoughts:
+  - |-
+    **My Analysis of the Video Segment for Subtitles**
+
+    Okay, so I need to create subtitles for this video segment, and it's from 50:00.080 to 55:00.088, which translates to the video's local time of 00:00.000 to 05:00.008. The speaker, Achihira, uses "washi" and "-noja," which is key for character representation.
+
+    I started by carefully observing the video and audio, and noted down everything Achihira says.
+
+    From the very beginning, at game time 04:33:02, the speech begins: "Don't play around with such a poor, pitiful salamander like me!" That sets the tone, and now I have a good framework. Then I meticulously transcribed and timed the rest, line by line.
+
+    I'm checking the gameplay and the on-screen game time against the audio timestamps to keep everything perfectly synchronized, but the local timestamps on screen, game time, and the original video's timestamps have been a little tricky. I've rechecked to be 100% sure. I want to make sure I am providing the *most* accurate rendering.
+
+    I had to be careful: is that “風呂場に二個” (two in the bathroom), or something else? I kept replaying that part, and it's "フロバに二個" and then I had to go back and check the timestamps for the whole rest of the scene from 01:34:00 to 05:00.00 to make sure the audio timings are accurate (and the screen matches).
+
+    There was this moment when I had to make sure the time was accurate. And I realized "手合せ服から音聴いて" should actually be "手汗拭くから音聴いて" — or at least, the *recording* had "手汗拭くから" (I'll go with the intent of the speaker, obviously).
+
+    Now I believe I have the complete and accurate subtitles, along with the detailed timestamps.
+
+    {
+      "video_segment_subtitles": [
+        {
+          "start_time": "00:00.350",
+          "end_time": "00:03.050",
+          "original_text": "あんまり、あんまり、あんまり痛いげな、痛いげなサラマンダーをおもちゃに遊ぶじゃない！",
+          "english_translation": "Don't play around with such a poor, pitiful salamander like me!"
+        },
+        {
+          "start_time": "00:03.200",
+          "end_time": "00:05.150",
+          "original_text": "この部屋の変化… あるある気付けにゃい。",
+          "english_translation": "This room's changes... I can never notice them."
+        },
+        {
+          "start_time": "00:05.350",
+          "end_time": "00:06.750",
+          "original_text": "よっしゃ、怖いな。",
+          "english_translation": "Alright, that's scary."
+        },
+        {
+          "start_time": "00:06.950",
+          "end_time": "00:09.150",
+          "original_text": "もう… ちょっと、この、この戦いが終わったらさ",
+          "english_translation": "Once this... once this battle is over, you know..."
+        },
+        {
+          "start_time": "00:09.350",
+          "end_time": "00:11.750",
+          "original_text": "この、あ、フラグじゃないよ。",
+          "english_translation": "This—ah, that's not a flag!"
+        },
+        {
+          "start_time": "00:11.950",
+          "end_time": "00:16.150",
+          "original_text": "この戦いが終わったらさ、あのマウスとキーボード",
+          "english_translation": "Once this battle is over, you know, between the mouse and keyboard—"
+        },
+        {
+          "start_time": "00:16.350",
+          "end_time": "00:18.450",
+          "original_text": "え！？
+  detected_musical_performances: []

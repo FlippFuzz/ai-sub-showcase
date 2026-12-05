@@ -1,0 +1,503 @@
+name: part_004
+video_duration_ms: 300008
+media_tag: 8BNwfVW4CrU
+model_name: gemini-3.5-flash-lite
+service_tier: null
+agentic_video: false
+user_context: This is a YouTube video from Mela Ch. 熱千めら‐ アソビ★まわり隊! channel. The video
+  title is '【JSP2】そろそろ‘‘ガチ‘‘ホラゲに挑戦するのじゃ（閲覧注意）【ホロライブ/熱千めら】'.
+segment_index: 4
+fallback_tier: 0
+tier_attempts: 0
+target_fps: null
+exhausted: false
+segment_offset_ms: 1200032
+global_summary:
+  overall_summary: In this livestream video, Hololive VTuber Achihira plays the psychological
+    horror simulation game 'Japan Stigmatized Property 2' (日本事故物件監視協会2 / JSP2). Throughout
+    the stream, she nervously navigates through four terrifying stages—Genatake Drive-in,
+    Residence K, Hotel Celine, and Animal Hospital K—acting as a night shift monitor
+    tasked with spotting anomalies and reporting them via security camera feeds between
+    midnight and 5 AM. Filled with hilarious screams, heavy sweating, and humorous
+    banter, she successfully clears all stages while interacting with her chat.
+  chapters:
+  - start: 00:00
+    end: '17:19'
+    title: Opening Chat & Game Introduction
+    description: Achihira greets her viewers, discusses weather pressure and health,
+      and introduces the horror game 'Japan Stigmatized Property 2' (JSP2), setting
+      up precautions to avoid accidentally closing the stream.
+    song_title: null
+    song_artist: null
+  - start: '17:19'
+    end: '37:07'
+    title: 'Stage 1: 玄岳ドライブイン (Genatake Drive-in)'
+    description: Achihira tackles the first stage set at the abandoned Genatake Drive-in,
+      navigating sudden jumpscares, eerie sounds, and anomaly reporting under extreme
+      tension.
+    song_title: null
+    song_artist: null
+  - start: '37:07'
+    end: '57:58'
+    title: 'Stage 2: K邸 (Residence K)'
+    description: Moving on to Stage 2 at Residence K, a house with a dark past and
+      a mysterious altar, Achihira struggles with memorizing room layouts and dealing
+      with intense jump scares and hand sweat.
+    song_title: null
+    song_artist: null
+  - start: '57:58'
+    end: '85:19'
+    title: 'Stage 3: ホテルセリーヌ (Hotel Celine)'
+    description: Achihira plays Stage 3 at the defunct Hotel Celine, encountering
+      bizarre mosaic art, eerie voices, and unsettling paranormal phenomena while
+      chatting about ASMR and viewer preferences.
+    song_title: null
+    song_artist: null
+  - start: '85:19'
+    end: '103:19'
+    title: 'Final Stage: K動物病院 (Animal Hospital K)'
+    description: In the final stage at Animal Hospital K, Achihira faces animal cages,
+      horrifying medical anomalies, and mysterious cult-like posters, ultimately managing
+      to survive and clear the entire game.
+    song_title: null
+    song_artist: null
+  - start: '103:19'
+    end: '108:21'
+    title: Ending Chat & Wrap-up
+    description: Achihira celebrates her successful full-game clear, reflects on the
+      terrifying experience, and interacts with chat regarding anomaly audio cues
+      before closing the stream.
+    song_title: null
+    song_artist: null
+  entities:
+  - name: Achihira
+    original_name: 熱千めら
+    role_or_affiliation: Hololive / アソビ☆まわり隊！
+    persona_lore: A cheerful fire-fighting salamander (火消しのサラマンダー) serving as the
+      'Goriyaku' (good fortune/blessing) representative for Asobi Mawaritai! She has
+      lived since the Edo period and is known for her hardworking and earnest personality
+      behind her clumsy, cheerful exterior.
+    speech_patterns_or_ticks: Uses first-person 'washi' (わし) and sentence ending '-noja'
+      (〜のじゃ) / '-nojaー' (〜のじゃー), along with catchphrases like 'Achichimera'.
+    visual_cues: Orange-red fiery hair and outfit theme, mask/horn accessories matching
+      her salamander firefighter motif.
+  domain_glossary:
+  - term: JSP2 / 日本事故物件監視協会2
+    meaning: Japan Stigmatized Property 2; a psychological horror simulation game
+      where players work as night shift monitors for a stigmatized property association,
+      reviewing security camera feeds to spot and report anomalies between midnight
+      and 5 AM.
+  - term: 事故物件 (Jiko Bukken)
+    meaning: Stigmatized property; a property where a death, murder, suicide, or accident
+      has occurred, often associated with hauntings in Japanese culture.
+  - term: 異変 (Ihen)
+    meaning: Anomaly or unusual phenomenon; changes or paranormal events occurring
+      in the monitored rooms that players must detect and report.
+  - term: ジャンプスケア (Jumpscare)
+    meaning: A startling, sudden scare tactic in horror games featuring abrupt visual
+      and auditory shocks.
+  - term: サラマンダー (Salamander)
+    meaning: A mythical fire amphibian/lizard species, which Achihira belongs to as
+      a fire-fighting salamander.
+  thoughts:
+  - |-
+    **Initial Assessment of Video Analysis Task**
+
+    Okay, so I have a new video to analyze: `video_1.webm`. It's a hefty one, clocking in at 6512 seconds – almost an hour and forty-eight minutes. The user has given me some helpful context, specifically the channel, "Mela Ch. 熱千めら‐ アソビ★まわり隊!", and the video title, "【JSP2】そろそろ‘‘ガチ‘‘ホラゲに挑戦するのじゃ（閲覧注意）【ホロライブ/熱千めら】". From that title, it looks like this is a Hololive member playing a "gachi" horror game. That's good information; it informs what I should be looking for.
+
+    Before I jump to any conclusions or implement any complex processing, I need to get a preliminary grasp on the video's content. I'll need to know whether the ASR transcript is available or not. To that end, I should start with some basic analysis, so let's use `google:load_video` with `include_asr: true` to load and get the video's transcript. That should give me a quick understanding of the structure of the video, and possibly save time later.
+  - |-
+    **Initial Assessment of the Video's Context**
+
+    Okay, let's break this down. First, I need to understand the video's structure and content, but before diving in, I need to get the user's provided context and instructions clear. The title itself, '【JSP2】そろそろ‘‘ガチ‘‘ホラゲに挑戦するのじゃ（閲覧注意）【ホロライブ/熱千めら】', immediately sparks some questions. "Hololive"? Is this a Hololive talent? I need to verify that. And who is 熱千めら (Atchihira)? I don't recall that name immediately. The user context mentions "Mela Ch. 熱千めら‐ アソビ★まわり隊! channel," and references the same title. So, I need to ensure this is accurate, and I need to solidify the spelling and understand the affiliation and lore. Time for a search to pin down the details. I need solid footing before proceeding.
+  - |-
+    **JSON Schema & Extraction: Final Thoughts**
+
+    Okay, here's the breakdown, from my perspective. This is a solid, clean process. The requirements are crystal clear, and the extraction targets are well-defined. My approach ensures I'm hitting every point: overall summary, the chronological chapter breakdown, the crucial entities (like Achihira with all her hololive info and speech patterns), and the all-important domain glossary. I've got this down to a science.
+
+    First, I assessed the video content. I identified the key components of the livestream: the horror game "Japan Stigmatized Property 2," and the VTuber Achihira playing through it, I then went about identifying the key sections of the video based on gameplay progression, and transcribed the associated timestamps. After that, I organized the chapters chronologically.
+
+    For the participants, I meticulously gathered information about Achihira. Her affiliation with Hololive, her role as the "Goriyaku" salamander, her Edo-period backstory - all key for understanding her persona. I paid special attention to her visual cues, speech patterns, and catchphrases, because those details bring her to life.
+
+    I also delved deep into the game's specifics. I defined key terminology: "Jiko Bukken," "Ihen," "Jumpscare," etc. These are crucial for a proper understanding of the video's content. I made sure to use proper English and Japanese terms to avoid any misinterpretation.
+
+    Now, the JSON construction. I'm meticulous about the rules: valid, parseable JSON, no comments, no control tokens (literal newlines and tabs), a single object matching the schema. I've re-reviewed everything, including the timestamps, chapter titles, descriptions, all of the required fields. I have also verified that the JSON schema and formatting rules are not violated.
+
+    With this level of organization and verification, I am now 100% confident in the quality of the final JSON output.
+subtitles_prompt_version: 19
+response:
+  subtitles:
+  - start: '00:00.032'
+    end: '00:01.452'
+    original: さっそく心臓がバクバクしております。
+    english: My heart is already pounding away.
+  - start: '00:01.892'
+    end: '00:06.012'
+    original: 今新音威村回るとかったら大変なことになっちゃうじゃない？こんなのあったっけ？わし覚えてない。
+    english: If we end up getting lost in Shin-Otoineppu right now, that would be
+      terrible, wouldn't it? Was this here before? I don't remember.
+  - start: '00:07.132'
+    end: '00:08.512'
+    original: えっ？パリンって言った。
+    english: Huh? It went "crack."
+  - start: '00:09.112'
+    end: '00:10.972'
+    original: パリンって言ったけど。
+    english: It went "crack," though.
+  - start: '00:12.132'
+    end: '00:15.612'
+    original: パリン言うたけど。何がパリン？何がパリン？
+    english: It said "crack." What cracked? What cracked?
+  - start: '00:17.372'
+    end: '00:19.452'
+    original: え、車なんてあったっけ？
+    english: Huh, was there a car here before?
+  - start: '00:20.972'
+    end: '00:21.932'
+    original: 車なんてあったっけ？
+    english: Was there a car here?
+  - start: '00:22.952'
+    end: '00:25.072'
+    original: あ、長堂っぽい。長堂っぽい。
+    english: Ah, looks like the lobby... Looks like the lobby.
+  - start: '00:25.292'
+    end: '00:28.532'
+    original: え、わしすごいかも。え、わし覚えるのいけるかも。
+    english: Hey, maybe I'm amazing at this. Hey, maybe I can actually memorize this.
+  - start: '00:29.932'
+    end: '00:33.432'
+    original: こんな紐垂れてたっけ？垂れてたっけ？
+    english: Was this string hanging down? Was it hanging down?
+  - start: '00:35.432'
+    end: '00:36.532'
+    original: あっ、垂れてたっぽい。
+    english: Ah, looks like it was hanging.
+  - start: '00:37.052'
+    end: '00:38.292'
+    original: わし、だめかも。
+    english: I might be hopeless at this.
+  - start: '00:39.712'
+    end: '00:43.912'
+    original: わし、あんまりかも。あんまり覚えげ上手じゃないかも。
+    english: I guess I'm not... I might not be very good at memorizing things.
+  - start: '00:45.392'
+    end: '00:46.332'
+    original: うーん。
+    english: Hmm.
+  - start: '00:48.332'
+    end: '00:49.252'
+    original: あんまない。
+    english: Not much here.
+  - start: '00:50.532'
+    end: '00:58.232'
+    original: あんまない。こ、こんなんだっけ？なんかいろいろ積んであったのは覚えてるんだけど。積んであったのは覚えてるんだけど、どんな感じで積んであったか
+    english: Not much. W-Was it like this? I remember they were piled up with various
+      things... I remember them being piled up, but how were they piled up—
+  - start: '00:59.632'
+    end: '01:04.672'
+    original: やめて、やめて！ぎょ、ぎょ…急に、急にクリア！びっくりした！
+    english: Stop it, stop it! Gyo, gyo... Suddenly, suddenly cleared! That startled
+      me!
+  - start: '01:04.992'
+    end: '01:08.572'
+    original: しかもなんか、わし、1発、1発死んじゃううへん！びっくりした！
+    english: And besides, I almost died on the very first try! I was so startled!
+  - start: '01:09.692'
+    end: '01:16.492'
+    original: あまり、あまり、あまり、あまり驚かせるで、ないぞ！あまり、あまりびっくりさせるで、ないぞ！
+    english: Don't go startling me so much! Don't go giving me such huge frights!
+  - start: '01:16.492'
+    end: '01:19.492'
+    original: 急に、急にでてくるやつ、え、なんかカーンっての、あ、1時の合図か。
+    english: Things that pop out all of a sudden... Huh, that "clang" sound—ah, must
+      be the 1 o'clock signal.
+  - start: '01:19.992'
+    end: '01:23.232'
+    original: なんか、きゅう、なんか、いいの、こんな、こんな、
+    english: Like, sud—like, is it okay to have this—like this—
+  - start: '01:24.312'
+    end: '01:25.872'
+    original: まだ、まだ、まだ1の1ですよ。
+    english: We're still, still, still on 1-1, you know.
+  - start: '01:26.512'
+    end: '01:31.872'
+    original: え、何？声する。なんか、モヤがかかってる。何？モヤがかかってる。え、消されなかった。
+    english: Huh, what? I hear a voice. There's some kind of haze. What? There's haze.
+      Huh, it didn't get cleared?
+  - start: '01:32.892'
+    end: '01:33.872'
+    original: え、でもモヤモヤしてるよあそこ。
+    english: Huh, but it's all hazy over there.
+  - start: '01:35.312'
+    end: '01:38.272'
+    original: でも声するよ？声するよ？え？
+    english: But I hear a voice, right? I hear a voice? Huh?
+  - start: '01:39.112'
+    end: '01:40.712'
+    original: おおお、人間、人間、人間…
+    english: Ohhh, human, human, human...
+  - start: '01:41.252'
+    end: '01:47.372'
+    original: やめてよ！お、お、おかしおかしくない！？にょにょにょにょにょにょにょにょにょにょにょにょにょ！
+    english: Stop it! Is-isn't this weird?! Nyo-nyo-nyo-nyo-nyo-nyo-nyo!
+  - start: '01:47.532'
+    end: '01:49.892'
+    original: うわ、音でか、音でか、音でか、音でか、音でか！
+    english: Whoa, the sound is so loud, so loud, so loud!
+  - start: '01:50.532'
+    end: '01:57.172'
+    original: も、もうわかりやすいと言ってしまえばわかりやすいが。わかりやすいが、これ、上こんなんじゃったっけ？
+    english: W-Well, if you say it's obvious, I suppose it's obvious. It's obvious,
+      but was upstairs like this before?
+  - start: '01:58.212'
+    end: '02:01.352'
+    original: 上こんなんじゃった？こんなんだったっけ？覚えてない。
+    english: Was upstairs like this? Was it like this? I don't remember.
+  - start: '02:01.492'
+    end: '02:03.352'
+    original: あ、こんなんだったっぽい。失礼いたしました。
+    english: Ah, looks like it was like this. Excuse me.
+  - start: '02:04.592'
+    end: '02:11.752'
+    original: うわぁぁぁ！なんか、え？なんか、いいのこんなしょっぱなから、しょっぱなからこんなフルスロットルで。
+    english: Waaah! What... Huh? Is it okay to go full throttle right from the very
+      beginning like this?
+  - start: '02:13.252'
+    end: '02:17.332'
+    original: い、いいの？よ、お主が言いなら、いい、いいけど。
+    english: I-Is that okay? If you say it's fine, I-I suppose it's fine, but...
+  - start: '02:18.052'
+    end: '02:19.492'
+    original: なんか、勢い強すぎない？
+    english: Isn't the momentum way too strong?
+  - start: '02:19.992'
+    end: '02:26.132'
+    original: てか、トイレ割れてたっけ？最初から。こんなトイレじゃったっけ？あ、こんなトイレだったっぽい。
+    english: Wait, was the toilet broken from the start? Was the toilet like this?
+      Ah, looks like the toilet was like this.
+  - start: '02:27.132'
+    end: '02:31.932'
+    original: え？何？何？何？何？何？声する、声する、声する、声する。
+    english: Huh? What? What? What? What? What? I hear a voice, I hear a voice!
+  - start: '02:32.412'
+    end: '02:35.032'
+    original: 絶対なんか、絶対なんかクリア。ぜ、絶対なんかクリア。
+    english: Definitely something... definitely something cleared. De-Definitely something
+      cleared!
+  - start: '02:36.552'
+    end: '02:41.872'
+    original: うわぁ、輪っかがいる。わっぱ、わっぱ、わっぱ。にょにょにょにょにょにょにょにょー！
+    english: Whoa, there's a ring-like figure. Wappa, wappa, wappa. Nyo-nyo-nyo-nyo-nyo-nyo-nyo!
+  - start: '02:42.512'
+    end: '02:43.372'
+    original: うんうんうんうんうん。
+    english: Mhm, mhm, mhm.
+  - start: '02:44.912'
+    end: '02:47.372'
+    original: ごごごごごごごごごご！
+    english: Gogogogogo!
+  - start: '02:47.872'
+    end: '02:56.292'
+    original: でもなんか、な、ない。え、こんな子供の絵あったっけ？でも、あるんだろなきっと。こ、こういう系ってあるんだろな。わしがガチで覚えてないだけで。
+    english: But like, th-there's nothing. Huh, was there a child's drawing like this?
+      But it's probably there. S-Stuff like this probably exists, I just genuinely
+      don't remember it.
+  - start: '02:56.812'
+    end: '03:02.132'
+    original: てか、ここってこんなのあったっけ？あ、あったわ。あ、あったわ。失礼いたしました。覚えててた、わし覚えててた。
+    english: Wait, was there something like this here? Ah, there was. Ah, there was.
+      Excuse me. I remembered, I remembered!
+  - start: '03:04.092'
+    end: '03:07.132'
+    original: 難しいな。覚えるのって難しい。
+    english: This is hard. Memorizing things is hard.
+  - start: '03:08.572'
+    end: '03:12.432'
+    original: なんもない。でも、いまんとこいい感じでみつけてるのでは。
+    english: Nothing there. But aren't I finding things in a pretty good rhythm so
+      far?
+  - start: '03:13.812'
+    end: '03:16.852'
+    original: いい感じに、わし発見回数多いんじゃない？
+    english: Don't I have a pretty high number of discoveries?
+  - start: '03:17.912'
+    end: '03:20.372'
+    original: ふんふんふんふん。こんなもんだったんじゃない？
+    english: Mhm mhm mhm. Wasn't it just like this?
+  - start: '03:23.772'
+    end: '03:27.392'
+    original: こんな血まみれだったかあんま覚えてないけど。こんな血まみれじゃったっけ？
+    english: I don't remember very well if it was this bloody, though. Was it this
+      bloody?
+  - start: '03:30.072'
+    end: '03:32.412'
+    original: こんなのあったっけ？こんな台あったっけ？
+    english: Was something like this here? Was there a table like this?
+  - start: '03:33.272'
+    end: '03:35.332'
+    original: あ、あったっぽい。マジ？
+    english: Ah, looks like there was. Seriously?
+  - start: '03:36.632'
+    end: '03:44.652'
+    original: え、こんなモヤモヤしてたっけ？でも、さっき押した時しててたって言われだしな。じゃあ、してたんだろな。
+    english: Huh, was it this hazy? But when I pressed it earlier, they told me it
+      was happening. So I guess it was happening.
+  - start: '03:50.052'
+    end: '03:51.592'
+    original: なんか歩く音聞こえるんだけど。
+    english: I feel like I hear walking footsteps.
+  - start: '03:53.972'
+    end: '03:56.132'
+    original: 何？このゴォーって音。
+    english: What is this roaring sound?
+  - start: '03:56.972'
+    end: '03:58.552'
+    original: 何？この音。え？
+    english: What is this sound? Huh?
+  - start: '03:59.052'
+    end: '04:04.672'
+    original: わし見つけすぎた？わし見つけすぎてなくなった？見つけたかも。
+    english: Did I find too much? Did I find too much and now it's gone? Maybe I found
+      it.
+  - start: '04:06.672'
+    end: '04:08.212'
+    original: 見つけすぎたかも。
+    english: Maybe I found too much.
+  - start: '04:11.452'
+    end: '04:14.652'
+    original: え、いま見つけすぎて何もないターンかも逆に。
+    english: Huh, maybe since I found too much, this is conversely a turn with nothing.
+  - start: '04:15.532'
+    end: '04:17.332'
+    original: 逆に！逆に何もないかも。
+    english: Conversely! Conversely, there might be nothing.
+  - start: '04:19.452'
+    end: '04:20.912'
+    original: トイレこんな感じだったっけ？
+    english: Was the toilet like this?
+  - start: '04:25.132'
+    end: '04:28.172'
+    original: え、こんなのおいてあったっけ？こんなの置いてなかった気がするわし。
+    english: Huh, was something like this placed here? I feel like this wasn't placed
+      here.
+  - start: '04:30.012'
+    end: '04:33.872'
+    original: あ、やっぱりね！やっぱりね！やっぱりね！
+    english: Ah, I knew it! I knew it! I knew it!
+  - start: '04:34.052'
+    end: '04:42.532'
+    original: 異変ありすぎて笑うのだが。異変ありすぎ、ありすぎるのに、お主全然見つけてなさすぎてやばいぜって言われている。
+    english: I have to laugh at how there are way too many anomalies. It's telling
+      me there are way too many anomalies, and since you haven't been finding any
+      at all, you're in big trouble.
+  - start: '04:43.712'
+    end: '04:47.752'
+    original: 立ち入り禁止なんて書いてあったっけ？書いてあったっけ？
+    english: Was "Keep Out" written there? Was it written there?
+  - start: '04:48.092'
+    end: '04:49.032'
+    original: 書いてなかったっぽい！
+    english: Looks like it wasn't written!
+  - start: '04:50.152'
+    end: '04:50.932'
+    original: うわあ！
+    english: Whoa!
+  - start: '04:53.372'
+    end: '04:55.772'
+    original: えへへー。
+    english: Eheheh.
+  - start: '04:56.552'
+    end: '04:58.732'
+    original: わし結構頑張って見つけてると思うんだけど。
+    english: I think I'm trying pretty hard to find them, though.
+  - start: '04:59.352'
+    end: '05:00.008'
+    original: なんか
+    english: Like...
+  thoughts:
+  - |-
+    {
+      "subs": [
+        {
+          "s": "00:00.032",
+          "e": "00:01.452",
+          "og": "さっそく心臓がバクバクしております。",
+          "en": "My heart is already pounding away."
+        },
+        {
+          "s": "00:01.892",
+          "e": "00:06.012",
+          "og": "今新音威村回るとかったら大変なことになっちゃうじゃない？こんなのあったっけ？わし覚えてない。",
+          "en": "If we end up getting lost in Shin-Otoineppu right now, that would be terrible, wouldn't it? Was this here before? I don't remember."
+        },
+        {
+          "s": "00:07.132",
+          "e": "00:08.512",
+          "og": "えっ？パリンって言った。",
+          "en": "Huh? It went \"crack.\""
+        },
+        {
+          "s": "00:09.112",
+          "e": "00:10.972",
+          "og": "パリンって言ったけど。",
+          "en": "It went \"crack,\" though."
+        },
+        {
+          "s": "00:12.132",
+          "e": "00:15.612",
+          "og": "パリン言うたけど。何がパリン？何がパリン？",
+          "en": "It said \"crack.\" What cracked? What cracked?"
+        },
+        {
+          "s": "00:17.372",
+          "e": "00:19.452",
+          "og": "え、車なんてあったっけ？",
+          "en": "Huh, was there a car here before?"
+        },
+        {
+          "s": "00:20.972",
+          "e": "00:21.932",
+          "og": "車なんてあったっけ？",
+          "en": "Was there a car here?"
+        },
+        {
+          "s": "00:22.952",
+          "e": "00:25.072",
+          "og": "あ、長堂っぽい。長堂っぽい。",
+          "en": "Ah, looks like the lobby... Looks like the lobby."
+        },
+        {
+          "s": "00:25.292",
+          "e": "00:28.532",
+          "og": "え、わしすごいかも。え、わし覚えるのいけるかも。",
+          "en": "Hey, maybe I'm amazing at this. Hey, maybe I can actually memorize this."
+        },
+        {
+          "s": "00:29.932",
+          "e": "00:33.432",
+          "og": "こんな紐垂れてたっけ？垂れてたっけ？",
+          "en": "Was this string hanging down? Was it hanging down?"
+        },
+        {
+          "s": "00:35.432",
+          "e": "00:36.532",
+          "og": "あっ、垂れてたっぽい。",
+          "en": "Ah, looks like it was hanging."
+        },
+        {
+          "s": "00:37.052",
+          "e": "00:38.292",
+          "og": "わし、だめかも。",
+          "en": "I might be hopeless at this."
+        },
+        {
+          "s": "00:39.712",
+          "e": "00:43.912",
+          "og": "わし、あんまりかも。あんまり覚えげ上手じゃないかも。",
+          "en": "I guess I'm not... I might not be very good at memorizing things."
+        },
+        {
+          "s": "00:45.392",
+          "e": "00:46.332",
+          "og": "う
+  detected_musical_performances: []
