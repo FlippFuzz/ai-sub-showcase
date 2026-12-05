@@ -2,7 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
-| 2026&#8209;12&#8209;05 | <a href="https://youtu.be/8BNwfVW4CrU"><img src="https://i.ytimg.com/vi/8BNwfVW4CrU/mqdefault.jpg" width="100" /></a> | [【JSP2】そろそろ‘‘ガチ‘‘ホラゲに挑戦するのじゃ（閲覧注意）【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=8BNwfVW4CrU) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/8BNwfVW4CrU) |
+| 2026&#8209;12&#8209;05 | <a href="https://youtu.be/8BNwfVW4CrU"><img src="https://i.ytimg.com/vi/8BNwfVW4CrU/mqdefault.jpg" width="100" /></a> | [【JSP2】そろそろ‘‘ガチ‘‘ホラゲに挑戦するのじゃ（閲覧注意）【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=8BNwfVW4CrU) | [g35l&#8209;g38f&#8209;g35l<br>011910](./v/8BNwfVW4CrU) |
 | 2026&#8209;12&#8209;04 | <a href="https://youtu.be/rsm6xNPb8Qc"><img src="https://i.ytimg.com/vi/rsm6xNPb8Qc/mqdefault.jpg" width="100" /></a> | [【視聴者参加型】わしと一緒に麻雀するのじゃ！#ホロじゃん 【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=rsm6xNPb8Qc) | [g35l&#8209;g38f&#8209;g35l<br>011910](./v/rsm6xNPb8Qc) |
 | 2026&#8209;11&#8209;30 | <a href="https://youtu.be/N6QPIKudFmM"><img src="https://i.ytimg.com/vi/N6QPIKudFmM/mqdefault.jpg" width="100" /></a> | [楽曲オタクのボカロ＆アニソン歌枠なのじゃ！【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=N6QPIKudFmM) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/N6QPIKudFmM) |
 | 2026&#8209;11&#8209;30 | <a href="https://youtu.be/ikySBdfCJI0"><img src="https://i.ytimg.com/vi/ikySBdfCJI0/mqdefault.jpg" width="100" /></a> | [真エンディングへ！ENGLISH PEAK STREAMのじゃ！【ホロライブ/アソビ★まわり隊！/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=ikySBdfCJI0) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/ikySBdfCJI0) |
