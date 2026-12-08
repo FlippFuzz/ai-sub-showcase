@@ -2,6 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
+| 2026&#8209;12&#8209;07 | <a href="https://youtu.be/59EByrvhE_w"><img src="https://i.ytimg.com/vi/59EByrvhE_w/mqdefault.jpg" width="100" /></a> | [【３D LIVE】WOLF DREAM ✨ 重大告知＆ゲストあり✨【 #大神ミオ周年記念ライブ2026 】](https://flippfuzz.github.io/ai-sub-player/?uploader=OokamiMio&v=59EByrvhE_w) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/59EByrvhE_w) |
 | 2026&#8209;10&#8209;07 | <a href="https://youtu.be/PlDgodRmrn0"><img src="https://i.ytimg.com/vi/PlDgodRmrn0/mqdefault.jpg" width="100" /></a> | [【 3D LIVE 】RosaMiAによる、初めてのアコースティックライブ【生歌唱】](https://flippfuzz.github.io/ai-sub-player/?uploader=OokamiMio&v=PlDgodRmrn0) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/PlDgodRmrn0) |
 | 2025&#8209;11&#8209;14 | <a href="https://youtu.be/pChQkIDyOJA"><img src="https://i.ytimg.com/vi/pChQkIDyOJA/mqdefault.jpg" width="100" /></a> | [【 チラ見せ】大神ミオ 1st Live.「Our Sparkle」ぴあアリーナMM](https://flippfuzz.github.io/ai-sub-player/?uploader=OokamiMio&v=pChQkIDyOJA) | [g36f&#8209;g35l<br>001809](./v/pChQkIDyOJA) |
 | 2024&#8209;11&#8209;14 | <a href="https://youtu.be/YqPVwYLcvrY"><img src="https://i.ytimg.com/vi/YqPVwYLcvrY/mqdefault.jpg" width="100" /></a> | [大神ミオ５周年記念ライブ『ナイトループ』【 ホロライブ / 大神ミオ 】](https://flippfuzz.github.io/ai-sub-player/?uploader=OokamiMio&v=YqPVwYLcvrY) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/YqPVwYLcvrY) |
