@@ -2,6 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
+| 2026&#8209;12&#8209;10 | <a href="https://youtu.be/Q78cQLTDnkc"><img src="https://i.ytimg.com/vi/Q78cQLTDnkc/mqdefault.jpg" width="100" /></a> | [電柱ソムリエの一歩も動かないGeoGuessrなのじゃ【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=Q78cQLTDnkc) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/Q78cQLTDnkc) |
 | 2026&#8209;12&#8209;09 | <a href="https://youtu.be/t7Ex22jEiPA"><img src="https://i.ytimg.com/vi/t7Ex22jEiPA/mqdefault.jpg" width="100" /></a> | [誰も悲しませないために、空気を読む「空気読み。4」【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=t7Ex22jEiPA) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/t7Ex22jEiPA) |
 | 2026&#8209;12&#8209;09 | <a href="https://youtu.be/rEy8Rio6QmA"><img src="https://i.ytimg.com/vi/rEy8Rio6QmA/mqdefault.jpg" width="100" /></a> | [【のじゃEnglish】バナナ記念日🍌困ったらWillﾊﾞﾅ-【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=rEy8Rio6QmA) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/rEy8Rio6QmA) |
 | 2026&#8209;12&#8209;06 | <a href="https://youtu.be/2qOZuHpT9cQ"><img src="https://i.ytimg.com/vi/2qOZuHpT9cQ/mqdefault.jpg" width="100" /></a> | [バケモノが人の心を取り戻す社会実験 #ホロ幸運研究所 のじゃ【Minecraft/ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=2qOZuHpT9cQ) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/2qOZuHpT9cQ) |
