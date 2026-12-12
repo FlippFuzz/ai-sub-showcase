@@ -2,7 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
-| 2026&#8209;10&#8209;07 | <a href="https://youtu.be/62AgiXDP3tU"><img src="https://i.ytimg.com/vi/62AgiXDP3tU/mqdefault.jpg" width="100" /></a> | [【#ふぉっくするーむ】白上フブキ生誕3DLIVE「ふぉっくするーむ!!」【白上フブキ/ホロライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=ShirakamiFubuki&v=62AgiXDP3tU) | [g35f&#8209;g35l<br>001809](./v/62AgiXDP3tU) |
+| 2026&#8209;10&#8209;05 | <a href="https://youtu.be/62AgiXDP3tU"><img src="https://i.ytimg.com/vi/62AgiXDP3tU/mqdefault.jpg" width="100" /></a> | [【#ふぉっくするーむ】白上フブキ生誕3DLIVE「ふぉっくするーむ!!」【白上フブキ/ホロライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=ShirakamiFubuki&v=62AgiXDP3tU) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/62AgiXDP3tU) |
 | 2026&#8209;08&#8209;13 | <a href="https://youtu.be/glvpySalt-Q"><img src="https://i.ytimg.com/vi/glvpySalt-Q/mqdefault.jpg" width="100" /></a> | [【#ホロボドゲ部】第２回!!エトコトバトルホロメン対決【ホロライブ/白上フブキ】](https://flippfuzz.github.io/ai-sub-player/?uploader=ShirakamiFubuki&v=glvpySalt-Q) | [g37f&#8209;g35l<br>001809](./v/glvpySalt-Q) |
 | 2025&#8209;11&#8209;14 | <a href="https://youtu.be/7Tm7dVsTPBk"><img src="https://i.ytimg.com/vi/7Tm7dVsTPBk/mqdefault.jpg" width="100" /></a> | [【#冥ハロ2025】白上フブキ生誕３DLIVE「冥界Halloween Night!」【白上フブキ/ホロライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=ShirakamiFubuki&v=7Tm7dVsTPBk) | [g36f&#8209;g35l<br>001809](./v/7Tm7dVsTPBk) |
 | 2025&#8209;11&#8209;13 | <a href="https://youtu.be/BRiz6VMcL8c"><img src="https://i.ytimg.com/vi/BRiz6VMcL8c/mqdefault.jpg" width="100" /></a> | [【チラ見せ】Shirakami Fubuki 1stLIVE FBKINGDOM “ANTHEM”](https://flippfuzz.github.io/ai-sub-player/?uploader=ShirakamiFubuki&v=BRiz6VMcL8c) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/BRiz6VMcL8c) |
