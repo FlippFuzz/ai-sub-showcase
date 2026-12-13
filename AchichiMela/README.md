@@ -2,7 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
-| 2026&#8209;12&#8209;13 | <a href="https://youtu.be/BFjAR_MAw5Q"><img src="https://i.ytimg.com/vi/BFjAR_MAw5Q/mqdefault.jpg" width="100" /></a> | [ボカロ語りまくりコラボなのじゃ！年表やプロフ帳も✨【ホロライブ/風真いろは/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=BFjAR_MAw5Q) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/BFjAR_MAw5Q) |
+| 2026&#8209;12&#8209;13 | <a href="https://youtu.be/BFjAR_MAw5Q"><img src="https://i.ytimg.com/vi/BFjAR_MAw5Q/mqdefault.jpg" width="100" /></a> | [ボカロ語りまくりコラボなのじゃ！年表やプロフ帳も✨【ホロライブ/風真いろは/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=BFjAR_MAw5Q) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/BFjAR_MAw5Q) |
 | 2026&#8209;12&#8209;11 | <a href="https://youtu.be/ngXWeJstNqU"><img src="https://i.ytimg.com/vi/ngXWeJstNqU/mqdefault.jpg" width="100" /></a> | [【JSP】序盤「余裕なのじゃ」後半「助けてほしいのじゃ…」【ホロライブ/アソビ★まわり隊！/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=ngXWeJstNqU) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/ngXWeJstNqU) |
 | 2026&#8209;12&#8209;10 | <a href="https://youtu.be/Q78cQLTDnkc"><img src="https://i.ytimg.com/vi/Q78cQLTDnkc/mqdefault.jpg" width="100" /></a> | [電柱ソムリエの一歩も動かないGeoGuessrなのじゃ【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=Q78cQLTDnkc) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/Q78cQLTDnkc) |
 | 2026&#8209;12&#8209;09 | <a href="https://youtu.be/t7Ex22jEiPA"><img src="https://i.ytimg.com/vi/t7Ex22jEiPA/mqdefault.jpg" width="100" /></a> | [誰も悲しませないために、空気を読む「空気読み。4」【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=t7Ex22jEiPA) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/t7Ex22jEiPA) |
