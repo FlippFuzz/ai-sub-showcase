@@ -2,7 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
-| 2026&#8209;09&#8209;07 | <a href="https://youtu.be/07qx3PL4b3U"><img src="https://i.ytimg.com/vi/07qx3PL4b3U/mqdefault.jpg" width="100" /></a> | [【 #常闇トワ生誕祭2026 】告知あり！新衣装お披露目ミニライブ🎶【 3DLIVE 】](https://flippfuzz.github.io/ai-sub-player/?uploader=TokoyamiTowa&v=07qx3PL4b3U) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/07qx3PL4b3U) |
+| 2026&#8209;08&#8209;08 | <a href="https://youtu.be/07qx3PL4b3U"><img src="https://i.ytimg.com/vi/07qx3PL4b3U/mqdefault.jpg" width="100" /></a> | [【 #常闇トワ生誕祭2026 】告知あり！新衣装お披露目ミニライブ🎶【 3DLIVE 】](https://flippfuzz.github.io/ai-sub-player/?uploader=TokoyamiTowa&v=07qx3PL4b3U) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/07qx3PL4b3U) |
 | 2026&#8209;01&#8209;08 | <a href="https://youtu.be/pmWH-wAJYRE"><img src="https://i.ytimg.com/vi/pmWH-wAJYRE/mqdefault.jpg" width="100" /></a> | [【 #常闇トワ6周年記念LIVE 】ROCK Festa !!!【 3DLIVE 】](https://flippfuzz.github.io/ai-sub-player/?uploader=TokoyamiTowa&v=pmWH-wAJYRE) | [g36f&#8209;g35l<br>001809](./v/pmWH-wAJYRE) |
 | 2025&#8209;11&#8209;13 | <a href="https://youtu.be/ZjuDUe4jnqE"><img src="https://i.ytimg.com/vi/ZjuDUe4jnqE/mqdefault.jpg" width="100" /></a> | [【チラ見せ】Tokoyami Towa 2nd Live "SHINier"【有明アリーナ】](https://flippfuzz.github.io/ai-sub-player/?uploader=TokoyamiTowa&v=ZjuDUe4jnqE) | [g36f&#8209;g35l<br>001809](./v/ZjuDUe4jnqE) |
 | 2025&#8209;11&#8209;08 | <a href="https://youtu.be/I4FbpwMb78U"><img src="https://i.ytimg.com/vi/I4FbpwMb78U/mqdefault.jpg" width="100" /></a> | [【 #常闇トワ生誕祭2025 】超重大発表あり！Sincerely,Towa【 3DLIVE 】](https://flippfuzz.github.io/ai-sub-player/?uploader=TokoyamiTowa&v=I4FbpwMb78U) | [g36f&#8209;g35l<br>001809](./v/I4FbpwMb78U) |
