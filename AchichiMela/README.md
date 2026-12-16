@@ -2,7 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
-| 2026&#8209;12&#8209;16 | <a href="https://youtu.be/MQKg2KZQ_vs"><img src="https://i.ytimg.com/vi/MQKg2KZQ_vs/mqdefault.jpg" width="100" /></a> | [🔰はじめてのマリオカート8DX練習なのじゃ #ホロ年末CUP2026【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=MQKg2KZQ_vs) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/MQKg2KZQ_vs) |
+| 2026&#8209;12&#8209;16 | <a href="https://youtu.be/MQKg2KZQ_vs"><img src="https://i.ytimg.com/vi/MQKg2KZQ_vs/mqdefault.jpg" width="100" /></a> | [🔰はじめてのマリオカート8DX練習なのじゃ #ホロ年末CUP2026【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=MQKg2KZQ_vs) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/MQKg2KZQ_vs) |
 | 2026&#8209;12&#8209;16 | <a href="https://youtu.be/GuSsiMd4F3I"><img src="https://i.ytimg.com/vi/GuSsiMd4F3I/mqdefault.jpg" width="100" /></a> | [【のじゃEnglish】通勤通学のお供に！English studyのじゃ！【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=GuSsiMd4F3I) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/GuSsiMd4F3I) |
 | 2026&#8209;12&#8209;13 | <a href="https://youtu.be/BFjAR_MAw5Q"><img src="https://i.ytimg.com/vi/BFjAR_MAw5Q/mqdefault.jpg" width="100" /></a> | [ボカロ語りまくりコラボなのじゃ！年表やプロフ帳も✨【ホロライブ/風真いろは/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=BFjAR_MAw5Q) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/BFjAR_MAw5Q) |
 | 2026&#8209;12&#8209;11 | <a href="https://youtu.be/ngXWeJstNqU"><img src="https://i.ytimg.com/vi/ngXWeJstNqU/mqdefault.jpg" width="100" /></a> | [【JSP】序盤「余裕なのじゃ」後半「助けてほしいのじゃ…」【ホロライブ/アソビ★まわり隊！/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=ngXWeJstNqU) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/ngXWeJstNqU) |
