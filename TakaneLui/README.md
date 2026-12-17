@@ -2,7 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
-| 2026&#8209;12&#8209;16 | <a href="https://youtu.be/zcUf0ved65A"><img src="https://i.ytimg.com/vi/zcUf0ved65A/mqdefault.jpg" width="100" /></a> | [【チラ見せ】鷹嶺ルイ1stライブ “REBELLION”【#鷹嶺ルイの反逆】](https://flippfuzz.github.io/ai-sub-player/?uploader=TakaneLui&v=zcUf0ved65A) | [g35l&#8209;g38f&#8209;g35l<br>011910](./v/zcUf0ved65A) |
+| 2026&#8209;12&#8209;16 | <a href="https://youtu.be/zcUf0ved65A"><img src="https://i.ytimg.com/vi/zcUf0ved65A/mqdefault.jpg" width="100" /></a> | [【チラ見せ】鷹嶺ルイ1stライブ “REBELLION”【#鷹嶺ルイの反逆】](https://flippfuzz.github.io/ai-sub-player/?uploader=TakaneLui&v=zcUf0ved65A) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/zcUf0ved65A) |
 | 2026&#8209;07&#8209;08 | <a href="https://youtu.be/T71ds94dnnM"><img src="https://i.ytimg.com/vi/T71ds94dnnM/mqdefault.jpg" width="100" /></a> | [【3DLIVE】超重大告知アリ！3D新衣装お披露目！！『Luminous Stairs』【鷹嶺ルイ/ホロライブ】#鷹嶺ルイ超重大生誕LIVE](https://flippfuzz.github.io/ai-sub-player/?uploader=TakaneLui&v=T71ds94dnnM) | [g37f&#8209;g35l<br>001809](./v/T71ds94dnnM) |
 | 2025&#8209;11&#8209;14 | <a href="https://youtu.be/28P_1Y0WbrM"><img src="https://i.ytimg.com/vi/28P_1Y0WbrM/mqdefault.jpg" width="100" /></a> | [【3DLIVE】重大告知あり‼パワーアップして帰ってきた音楽番組『MUSIC GARDEN』🎤✨【#鷹嶺ルイ生誕祭2025】](https://flippfuzz.github.io/ai-sub-player/?uploader=TakaneLui&v=28P_1Y0WbrM) | [g36f&#8209;g35l<br>001809](./v/28P_1Y0WbrM) |
 | 2025&#8209;11&#8209;08 | <a href="https://youtu.be/PHrZ_dRSy_4"><img src="https://i.ytimg.com/vi/PHrZ_dRSy_4/mqdefault.jpg" width="100" /></a> | [【 3D LIVE 】Lapis Lazuli / 重大告知アリ！【 #鷹嶺ルイ重大告知LIVE 】](https://flippfuzz.github.io/ai-sub-player/?uploader=TakaneLui&v=PHrZ_dRSy_4) | [g36f&#8209;g35l<br>001809](./v/PHrZ_dRSy_4) |
