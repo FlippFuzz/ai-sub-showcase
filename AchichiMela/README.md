@@ -2,6 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
+| 2026&#8209;12&#8209;19 | <a href="https://youtu.be/5CumhTtWF-Y"><img src="https://i.ytimg.com/vi/5CumhTtWF-Y/mqdefault.jpg" width="100" /></a> | [わしより運いいホロメン見つける #ホロ幸運研究所【Minecraft/ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=5CumhTtWF-Y) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/5CumhTtWF-Y) |
 | 2026&#8209;12&#8209;18 | <a href="https://youtu.be/QALBaRk2jRI"><img src="https://i.ytimg.com/vi/QALBaRk2jRI/mqdefault.jpg" width="100" /></a> | [【#ホロ年末CUP2026】マリカ歴1週間、いざ大会へ！！！【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=QALBaRk2jRI) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/QALBaRk2jRI) |
 | 2026&#8209;12&#8209;17 | <a href="https://youtu.be/daAbXrrwf8g"><img src="https://i.ytimg.com/vi/daAbXrrwf8g/mqdefault.jpg" width="100" /></a> | [言語化オタクがマリン先輩を徹底深掘り👀 #熱千めらの人間観察【ホロライブ/宝鐘マリン/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=daAbXrrwf8g) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/daAbXrrwf8g) |
 | 2026&#8209;12&#8209;16 | <a href="https://youtu.be/MQKg2KZQ_vs"><img src="https://i.ytimg.com/vi/MQKg2KZQ_vs/mqdefault.jpg" width="100" /></a> | [🔰はじめてのマリオカート8DX練習なのじゃ #ホロ年末CUP2026【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=MQKg2KZQ_vs) | [g35l&#8209;g4h&#8209;g35l<br>011910](./v/MQKg2KZQ_vs) |
