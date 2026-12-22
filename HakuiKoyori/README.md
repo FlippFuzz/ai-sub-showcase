@@ -2,6 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
+| 2026&#8209;12&#8209;22 | <a href="https://youtu.be/9ZQ4eOjYX1w"><img src="https://i.ytimg.com/vi/9ZQ4eOjYX1w/mqdefault.jpg" width="100" /></a> | [【チラ見せ枠】博衣こより 1st Live “Dream Spark”【 #夢煌めけこより 】](https://flippfuzz.github.io/ai-sub-player/?uploader=HakuiKoyori&v=9ZQ4eOjYX1w) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/9ZQ4eOjYX1w) |
 | 2026&#8209;10&#8209;11 | <a href="https://youtu.be/bkuQTaGvLSM"><img src="https://i.ytimg.com/vi/bkuQTaGvLSM/mqdefault.jpg" width="100" /></a> | [【 3D Live 】ソロライブ情報解禁‼️初の3D新衣装お披露目ライブ＆告知アリ‼️こよりわかり手選手権👑 #夢煌めけこより 【宝鐘マリン/尾丸ポルカ/ラプラス・ダークネス/博衣こより／ホロライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=HakuiKoyori&v=bkuQTaGvLSM) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/bkuQTaGvLSM) |
 | 2026&#8209;09&#8209;30 | <a href="https://youtu.be/lwLTWCM21y0"><img src="https://i.ytimg.com/vi/lwLTWCM21y0/mqdefault.jpg" width="100" /></a> | [\[GIRLS' REAL TALK!\] A Talk Show Where We Give Serious Answers to "Questions You Were Too Afraid t...](https://flippfuzz.github.io/ai-sub-player/?uploader=HakuiKoyori&v=lwLTWCM21y0) | [g38f&#8209;g35l<br>001809](./v/lwLTWCM21y0) |
 | 2026&#8209;09&#8209;12 | <a href="https://youtu.be/_Rvx92mPFT0"><img src="https://i.ytimg.com/vi/_Rvx92mPFT0/mqdefault.jpg" width="100" /></a> | [【完全生3D】 #博衣こより超重大告知 アリ‼ アコースティックライブin Autumn #holoAcousticLive 【AZKi/常闇トワ/こぼ・かなえる/虎金妃笑虎/博衣こより／ホロライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=HakuiKoyori&v=_Rvx92mPFT0) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/_Rvx92mPFT0) |
