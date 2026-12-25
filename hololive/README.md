@@ -2,6 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
+| 2026&#8209;12&#8209;25 | <a href="https://youtu.be/OhhdgYVVJ-A"><img src="https://i.ytimg.com/vi/OhhdgYVVJ-A/mqdefault.jpg" width="100" /></a> | [【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】](https://flippfuzz.github.io/ai-sub-player/?uploader=hololive&v=OhhdgYVVJ-A) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/OhhdgYVVJ-A) |
 | 2026&#8209;08&#8209;17 | <a href="https://youtu.be/foYXAlJiq68"><img src="https://i.ytimg.com/vi/foYXAlJiq68/mqdefault.jpg" width="100" /></a> | [【3D LIVE】ねぽらぼ6周年記念「Grimoire 4♡Ever」【#ねぽらぼ6周年3Dライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=hololive&v=foYXAlJiq68) | [g37f&#8209;g35l<br>001809](./v/foYXAlJiq68) |
 | 2026&#8209;04&#8209;29 | <a href="https://youtu.be/5Cy0vzUhQhE"><img src="https://i.ytimg.com/vi/5Cy0vzUhQhE/mqdefault.jpg" width="100" /></a> | [【チラ見せ】秘密結社holoX Live 2026「First MISSION」【 #SSholoX世界リペイント計画】](https://flippfuzz.github.io/ai-sub-player/?uploader=hololive&v=5Cy0vzUhQhE) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/5Cy0vzUhQhE) |
 | 2026&#8209;04&#8209;08 | <a href="https://youtu.be/mCgAcTJyvts"><img src="https://i.ytimg.com/vi/mCgAcTJyvts/mqdefault.jpg" width="100" /></a> | [【チラ見せ】hololive 7th fes. Ridin' on Dreams STAGE4【#hololivefesEXPO26_DAY3】](https://flippfuzz.github.io/ai-sub-player/?uploader=hololive&v=mCgAcTJyvts) | [g36f&#8209;g35l<br>001809](./v/mCgAcTJyvts) |
