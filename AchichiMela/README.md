@@ -2,7 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
-| 2026&#8209;12&#8209;25 | <a href="https://youtu.be/oH10Bd3oK7I"><img src="https://i.ytimg.com/vi/oH10Bd3oK7I/mqdefault.jpg" width="100" /></a> | [おちゃめ機能/アソビ★まわり隊！(cover)【歌ってみた/ホロライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=oH10Bd3oK7I) | [g35l&#8209;g36f&#8209;g35l<br>011910](./v/oH10Bd3oK7I) |
+| 2026&#8209;12&#8209;25 | <a href="https://youtu.be/oH10Bd3oK7I"><img src="https://i.ytimg.com/vi/oH10Bd3oK7I/mqdefault.jpg" width="100" /></a> | [おちゃめ機能/アソビ★まわり隊！(cover)【歌ってみた/ホロライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=oH10Bd3oK7I) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/oH10Bd3oK7I) |
 | 2026&#8209;12&#8209;23 | <a href="https://youtu.be/9imkQEoF1LI"><img src="https://i.ytimg.com/vi/9imkQEoF1LI/mqdefault.jpg" width="100" /></a> | [【JSP2】特別手当に挑戦するもぽわぽわすぎて苦戦のじゃ…【ホロライブ/アソビ★まわり隊！/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=9imkQEoF1LI) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/9imkQEoF1LI) |
 | 2026&#8209;12&#8209;23 | <a href="https://youtu.be/AgJEPWlaSA4"><img src="https://i.ytimg.com/vi/AgJEPWlaSA4/mqdefault.jpg" width="100" /></a> | [【のじゃEnglish】通勤通学のお供に！English studyのじゃ！【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=AgJEPWlaSA4) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/AgJEPWlaSA4) |
 | 2026&#8209;12&#8209;20 | <a href="https://youtu.be/Ocg74tWKBdU"><img src="https://i.ytimg.com/vi/Ocg74tWKBdU/mqdefault.jpg" width="100" /></a> | [熱千めら先生はじめてのめっちゃカメレオン【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=Ocg74tWKBdU) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/Ocg74tWKBdU) |
