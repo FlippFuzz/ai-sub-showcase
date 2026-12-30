@@ -2,6 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
+| 2026&#8209;12&#8209;30 | <a href="https://youtu.be/g5x_WqFM_DI"><img src="https://i.ytimg.com/vi/g5x_WqFM_DI/mqdefault.jpg" width="100" /></a> | [【のじゃEnglish】2026年お面納めなのじゃ【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=g5x_WqFM_DI) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/g5x_WqFM_DI) |
 | 2026&#8209;12&#8209;29 | <a href="https://youtu.be/1SR9kUYuqXM"><img src="https://i.ytimg.com/vi/1SR9kUYuqXM/mqdefault.jpg" width="100" /></a> | [【#ホロドリ】デカマンダーと参加型ポカジャン！！！！【ホロライブ/アソビ★まわり隊！/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=1SR9kUYuqXM) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/1SR9kUYuqXM) |
 | 2026&#8209;12&#8209;28 | <a href="https://youtu.be/MAcjU1CQT4o"><img src="https://i.ytimg.com/vi/MAcjU1CQT4o/mqdefault.jpg" width="100" /></a> | [楽曲オタクの #ホロドリ【ホロライブ/アソビ★まわり隊！/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=MAcjU1CQT4o) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/MAcjU1CQT4o) |
 | 2026&#8209;12&#8209;27 | <a href="https://youtu.be/HvBduMeEw44"><img src="https://i.ytimg.com/vi/HvBduMeEw44/mqdefault.jpg" width="100" /></a> | [謎解きチルゲーのBIG WALKなのじゃ！【ホロライブ/熱千めら】](https://flippfuzz.github.io/ai-sub-player/?uploader=AchichiMela&v=HvBduMeEw44) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/HvBduMeEw44) |
