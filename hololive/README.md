@@ -2,6 +2,7 @@
 
 | Date (JST) | Thumbnail | Title | Best Model |
 | :---: | :---: | :--- | :---: |
+| 2027&#8209;01&#8209;01 | <a href="https://youtu.be/8LIivYJT5X4"><img src="https://i.ytimg.com/vi/8LIivYJT5X4/mqdefault.jpg" width="100" /></a> | [【重大発表】2027年は未年！「超ドドド級羊祭！」始動！！🐏【角巻わため/ホロライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=hololive&v=8LIivYJT5X4) | [g35l&#8209;g35l&#8209;g35l<br>011910](./v/8LIivYJT5X4) |
 | 2027&#8209;01&#8209;01 | <a href="https://youtu.be/1hEmuJOxNTI"><img src="https://i.ytimg.com/vi/1hEmuJOxNTI/mqdefault.jpg" width="100" /></a> | [【年末超特番】ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027](https://flippfuzz.github.io/ai-sub-player/?uploader=hololive&v=1hEmuJOxNTI) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/1hEmuJOxNTI) |
 | 2026&#8209;12&#8209;25 | <a href="https://youtu.be/OhhdgYVVJ-A"><img src="https://i.ytimg.com/vi/OhhdgYVVJ-A/mqdefault.jpg" width="100" /></a> | [【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】](https://flippfuzz.github.io/ai-sub-player/?uploader=hololive&v=OhhdgYVVJ-A) | [g35l&#8209;ghe&#8209;g35l<br>011910](./v/OhhdgYVVJ-A) |
 | 2026&#8209;08&#8209;17 | <a href="https://youtu.be/foYXAlJiq68"><img src="https://i.ytimg.com/vi/foYXAlJiq68/mqdefault.jpg" width="100" /></a> | [【3D LIVE】ねぽらぼ6周年記念「Grimoire 4♡Ever」【#ねぽらぼ6周年3Dライブ】](https://flippfuzz.github.io/ai-sub-player/?uploader=hololive&v=foYXAlJiq68) | [g37f&#8209;g35l<br>001809](./v/foYXAlJiq68) |
